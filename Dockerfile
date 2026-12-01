@@ -1,6 +1,6 @@
 FROM rust:1.100.0-alpine3.24@sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe077631a80e4e742a760c38beadc33 AS builder
 
-ENV RUSTUP_TOOLCHAIN=1.99.1
+ENV RUSTUP_TOOLCHAIN=1.100.0
 WORKDIR /build
 RUN apk add --no-cache g++ cmake perl
 COPY . .
