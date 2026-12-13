@@ -9,7 +9,7 @@ RUN --mount=type=cache,target=/usr/local/cargo/registry,sharing=locked \
     cargo build --locked --release --package spine-cli \
     && install -D -m 0755 target/release/spine /out/spine
 
-FROM alpine:3.24@sha256:be2656061b536c1883c4034790e21d0a09c5aaaf51968b89368a3c0371ea2c9a AS runtime
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS runtime
 
 ARG APP_VERSION=0.3.4
 LABEL org.opencontainers.image.title="Spine" \
